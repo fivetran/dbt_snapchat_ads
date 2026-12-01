@@ -13,8 +13,8 @@ schema_data_changes:
       source millisecond fields by 1,000,000.'
     new: '`screen_time`, `view_time`, and `attachment_total_view_time` divide their
       source millisecond fields by 1,000.'
-    notes: Values are 1,000 times larger than in previous versions. The models now return
-      seconds as documented.
+    notes: Values are 1,000 times larger than in previous versions. The models now
+      return seconds as documented.
 contributors:
 - name: Bishop Kammeraad
   github_handle: porkedchop
