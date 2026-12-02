@@ -1,3 +1,17 @@
+# dbt_snapchat_ads v1.4.1
+
+[PR #60](https://github.com/fivetran/dbt_snapchat_ads/pull/60) includes the following updates:
+
+## Schema/Data Change
+**1 total change • 0 possible breaking changes**
+
+| Data Model(s) | Change type | Old | New | Notes |
+| ------------- | ----------- | --- | --- | ----- |
+| [stg_snapchat_ads__ad_hourly_report](https://fivetran.github.io/dbt_snapchat_ads/#!/model/model.snapchat_ads.stg_snapchat_ads__ad_hourly_report)<br>[stg_snapchat_ads__ad_squad_hourly_report](https://fivetran.github.io/dbt_snapchat_ads/#!/model/model.snapchat_ads.stg_snapchat_ads__ad_squad_hourly_report)<br>[stg_snapchat_ads__campaign_hourly_report](https://fivetran.github.io/dbt_snapchat_ads/#!/model/model.snapchat_ads.stg_snapchat_ads__campaign_hourly_report)<br>[stg_snapchat_ads__campaign_geo_country_daily_report](https://fivetran.github.io/dbt_snapchat_ads/#!/model/model.snapchat_ads.stg_snapchat_ads__campaign_geo_country_daily_report)<br>[stg_snapchat_ads__campaign_geo_region_daily_report](https://fivetran.github.io/dbt_snapchat_ads/#!/model/model.snapchat_ads.stg_snapchat_ads__campaign_geo_region_daily_report) | Changed field/model | `screen_time`, `view_time`, and `attachment_total_view_time` divided their source millisecond fields by 1,000,000. | `screen_time`, `view_time`, and `attachment_total_view_time` divide their source millisecond fields by 1,000. | Values are 1,000 times larger than in previous versions. The models now return seconds as documented. |
+
+## Contributors
+- [@porkedchop](https://github.com/porkedchop) ([PR #55](https://github.com/fivetran/dbt_snapchat_ads/pull/55)) — Bishop Kammeraad: Reported and fixed the millisecond-to-second conversion in the five report staging models.
+
 # dbt_snapchat_ads v1.4.0
 
 [PR #58](https://github.com/fivetran/dbt_snapchat_ads/pull/58) includes the following updates:
